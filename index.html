@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explore Pakistan | Luxury Travel</title>
+<style>
+:root{--g:#174c43;--g-dark:#102f2a;--gold:#c9a96a;--cream:#f7f5ef;--ink:#142b2a;--muted:#687570;--line:#e9e3d8;--shadow:0 12px 34px rgba(20,43,42,.09)}*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#fbfaf6 0%,var(--cream) 48%,#f5f2ea 100%);color:var(--ink);font:15px/1.7 'Segoe UI',Arial,sans-serif;letter-spacing:.1px}
+header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid var(--line);box-shadow:0 4px 18px rgba(20,43,42,.045)}
+nav{max-width:1180px;margin:auto;padding:15px 20px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.brand{font:bold 23px Georgia;color:var(--g);letter-spacing:1.2px;margin-right:auto}.brand span{color:var(--gold)}
+nav a{color:var(--ink);text-decoration:none;font-size:13px;letter-spacing:.45px;font-weight:700;padding:10px 17px;border:1px solid var(--line);border-radius:6px;background:#fbfaf7;transition:all .25s ease}nav a:hover{color:#fff;background:var(--g);border-color:var(--g);transform:translateY(-2px);box-shadow:0 5px 14px #174c4322}
+main{max-width:1180px;margin:auto;padding:34px 20px 58px;min-height:70vh}
+.hero{padding:clamp(58px,8vw,104px) clamp(24px,5vw,66px);color:white;background:linear-gradient(100deg,rgba(10,35,31,.91) 0%,rgba(10,35,31,.58) 52%,rgba(10,35,31,.12) 100%),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=90') center 48%/cover;border-radius:12px;min-height:390px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
+h1{font:clamp(38px,6vw,66px)/1.08 Georgia;margin:12px 0;letter-spacing:-1.1px}h2{font:clamp(27px,3.4vw,36px)/1.2 Georgia;letter-spacing:-.45px;margin:8px 0 12px} .gold{color:var(--gold);letter-spacing:2.2px;text-transform:uppercase;font-size:11px;font-weight:800}
+.btn{display:inline-block;background:var(--g);color:white;padding:12px 19px;border:0;border-radius:5px;text-decoration:none;cursor:pointer;font-weight:700;font-size:13px;letter-spacing:.35px;box-shadow:0 5px 14px rgba(23,76,67,.12);transition:transform .22s ease,background .22s ease,box-shadow .22s ease}.btn:hover{background:var(--g-dark);transform:translateY(-2px);box-shadow:0 9px 20px rgba(23,76,67,.2)}
+.hero .btn{background:var(--gold);color:#172a26}
+.home-intro{margin:28px 0 34px;display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:stretch}
+.intro-panel,.mini-stat{background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:9px;padding:24px;box-shadow:0 6px 20px rgba(20,43,42,.035)}
+.intro-panel h2{margin:0 0 8px}.intro-panel p{color:#65716c;margin:0}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.mini-stat strong{display:block;font:26px Georgia;color:var(--g)}.mini-stat span{font-size:13px;color:#65716c}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:30px}
+.section-head p{color:#65716c;margin:0 0 8px}
+.home-card .card-meta{font-size:12px;color:#ad8747;font-weight:bold;text-transform:uppercase;letter-spacing:1px}
+.home-card .btn{margin-top:8px}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0}
+.why-item{background:#fff;padding:21px;border:1px solid var(--line);border-radius:9px;box-shadow:0 5px 18px rgba(20,43,42,.035)}
+.why-item h3{font:20px Georgia;margin:0 0 6px}.why-item p{color:#65716c;margin:0;font-size:14px}
+.region-strip{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0 30px}
+
+.region-strip{gap:12px}
+.region-strip button{background:#fff;border:1px solid var(--line);border-radius:8px;padding:13px 17px;font-size:13px;color:var(--g);font-weight:750;cursor:pointer;box-shadow:0 4px 14px rgba(20,43,42,.035);transition:all .25s ease}
+.region-strip button:hover,.region-strip button:focus-visible{background:var(--g);border-color:var(--g);color:#fff;transform:translateY(-4px);box-shadow:0 10px 22px rgba(23,76,67,.17);outline:none}
+.region-strip button span{display:block;font-size:10px;font-weight:500;opacity:.72;margin-top:2px}
+.region-links{display:flex;flex-wrap:wrap;gap:8px;margin:-14px 0 28px}
+.region-links button{border:0;background:#eee9df;color:#425a52;border-radius:30px;padding:7px 12px;font-size:12px;cursor:pointer;transition:all .2s}
+.region-links button:hover{background:var(--gold);color:#172a26;transform:translateY(-2px)}
+
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;position:relative;box-shadow:0 5px 18px rgba(20,43,42,.045)}.card:hover{transform:translateY(-7px);box-shadow:0 18px 38px rgba(20,43,42,.14);border-color:#d4bd91}.card img{width:100%;height:215px;object-fit:cover;transition:transform .55s ease;display:block;background:linear-gradient(135deg,#d9e2dc,#9eb6aa)}.card:hover img{transform:scale(1.055)}.card img.image-unavailable{object-fit:contain;padding:34px;background:#e8e5dd}.card div{padding:19px 20px 21px}.card h3{font:23px Georgia;margin:5px 0 7px;transition:color .25s ease}.card:hover h3{color:#ad8747}.card p{color:#65716c;margin:8px 0}.card .btn{transition:transform .25s ease,background .25s ease}.card:hover .btn{transform:translateY(-2px);background:#ad8747}
+input,select,textarea{font:inherit;width:100%;padding:12px;border:1px solid #ccc;margin:5px 0 14px;background:white}label{font-weight:bold}
+form{background:white;padding:26px;max-width:700px;border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow)}footer{background:linear-gradient(120deg,#102c28,#174c43);color:white;text-align:center;padding:32px 20px;letter-spacing:.35px}
+.page{display:none}.page.active{display:block}.info-panel{background:#fff;border:1px solid var(--line);border-radius:10px;padding:clamp(22px,4vw,38px);box-shadow:var(--shadow);margin:20px 0}.info-panel p{color:#65716c;max-width:850px}.contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}.contact-item{background:#f8f6f0;border:1px solid var(--line);border-radius:8px;padding:20px}.contact-item strong{display:block;color:var(--g);font:20px Georgia;margin-bottom:6px}.contact-item a{color:var(--g);font-weight:700;text-decoration:none;overflow-wrap:anywhere}.package-note{font-size:13px;color:#65716c}.filter{display:flex;gap:12px;flex-wrap:wrap}.filter input{max-width:360px}.filter select{max-width:220px}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#142b2a;color:white;padding:12px 18px;border-radius:5px;display:none}
+@media(prefers-reduced-motion:reduce){.card,.card img,.card h3,.card .btn{transition:none!important}.card:hover{transform:none}.card:hover img{transform:none}}\n@media(max-width:800px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:340px}nav{justify-content:center}.brand{width:100%;text-align:center;margin:0 0 5px}.home-intro{grid-template-columns:1fr}.why-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.contact-grid{grid-template-columns:1fr}.region-strip button{flex:1 1 100%;text-align:left}.cards{grid-template-columns:1fr}.card img{height:220px}main{padding:20px 14px 42px}nav{gap:7px}nav a{font-size:12px;padding:8px 10px}.hero{padding:46px 22px;min-height:330px}.why-grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+html {
+  scroll-padding-top: 120px;
+}
+.page {
+  scroll-margin-top: 120px;
+  padding-top: 10px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.card div {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.card .btn {
+  margin-top: auto;
+  align-self: flex-start;
+}
+</style></head><body>
+<header><nav><div class="brand">EXPLORE<span>PAKISTAN</span></div>
+<a href="#home" onclick="showPage('home')">Home</a><a href="#destinations" onclick="showPage('destinations')">Destinations</a>
+<a href="#packages" onclick="showPage('packages')">Packages</a><a href="#booking" onclick="showPage('booking')">Booking</a><a href="#about" onclick="showPage('about')">About</a><a href="#contact" onclick="showPage('contact')">Contact</a></nav></header>
+<main>
+<section id="home" class="page active"><div class="hero"><div class="gold">Luxury journeys • Pakistan</div><h1>Discover the soul<br>of Pakistan.</h1><p>Curated journeys through mountain peaks, timeless cities, peaceful lakes and beautiful coastlines.</p><button class="btn" onclick="showPage('destinations')">Explore destinations</button></div>
+<div class="home-intro"><div class="intro-panel"><div class="gold">A country of many stories</div><h2>From mighty mountains to historic streets</h2><p>Explore Pakistan's breathtaking landscapes, rich traditions and welcoming cities. Find inspiration for your next trip, discover places by region and choose a travel package that suits your journey.</p></div><div class="stats"><div class="mini-stat"><strong>25+</strong><span>Places to discover</span></div><div class="mini-stat"><strong>6</strong><span>Regions featured</span></div><div class="mini-stat"><strong>4 Seasons</strong><span>Different travel moods</span></div><div class="mini-stat"><strong>One trip</strong><span>Many unforgettable stories</span></div></div></div>
+<div class="section-head"><div><div class="gold">Start exploring</div><h2>Featured destinations</h2></div></div>
+<div class="cards">
+<article class="card home-card"><img class="named-image" loading="lazy" data-place="Hunza Valley" alt="Hunza Valley, Pakistan"><div><span class="card-meta">Gilgit-Baltistan</span><h3>Hunza Valley</h3><p>Snow-capped peaks, historic forts and peaceful villages.</p><button class="btn" onclick="chooseDestination('Hunza Valley')">Plan visit</button></div></article>
+<article class="card home-card"><img class="named-image" loading="lazy" data-place="Skardu" alt="Skardu, Pakistan"><div><span class="card-meta">Gilgit-Baltistan</span><h3>Skardu</h3><p>Discover beautiful lakes, cold deserts and mountain views.</p><button class="btn" onclick="chooseDestination('Skardu')">Plan visit</button></div></article>
+<article class="card home-card"><img class="named-image" loading="lazy" data-place="Lahore" alt="Lahore, Pakistan"><div><span class="card-meta">Punjab</span><h3>Lahore</h3><p>Experience Mughal architecture, lively bazaars and famous food.</p><button class="btn" onclick="chooseDestination('Lahore')">Plan visit</button></div></article>
+<article class="card home-card"><img class="named-image" loading="lazy" data-place="Neelum Valley" alt="Neelum Valley, Azad Kashmir"><div><span class="card-meta">Azad Kashmir</span><h3>Neelum Valley</h3><p>Rivers, forests and green mountain landscapes.</p><button class="btn" onclick="chooseDestination('Neelum Valley')">Plan visit</button></div></article>
+<article class="card home-card"><img class="named-image" loading="lazy" data-place="Fairy Meadows" alt="Fairy Meadows and Nanga Parbat, Pakistan"><div><span class="card-meta">Gilgit-Baltistan</span><h3>Fairy Meadows</h3><p>A memorable viewpoint beneath the mighty Nanga Parbat.</p><button class="btn" onclick="chooseDestination('Fairy Meadows')">Plan visit</button></div></article>
+<article class="card home-card"><img class="named-image" loading="lazy" data-place="Gwadar" alt="Gwadar coastline, Pakistan"><div><span class="card-meta">Balochistan</span><h3>Gwadar</h3><p>Coastal scenery, blue waters and the Arabian Sea.</p><button class="btn" onclick="chooseDestination('Gwadar')">Plan visit</button></div></article>
+<article class="card home-card"><img class="named-image" loading="lazy" data-place="Karachi" alt="Karachi, Pakistan"><div><span class="card-meta">Sindh</span><h3>Karachi</h3><p>A lively coastal city with beaches, culture and food.</p><button class="btn" onclick="chooseDestination('Karachi')">Plan visit</button></div></article>
+<article class="card home-card"><img class="named-image" loading="lazy" data-place="Taxila" alt="Taxila archaeological site, Pakistan"><div><span class="card-meta">Punjab</span><h3>Taxila</h3><p>Explore remarkable archaeological and cultural heritage.</p><button class="btn" onclick="chooseDestination('Taxila')">Plan visit</button></div></article>
+<article class="card home-card"><img class="named-image" loading="lazy" data-place="Hingol National Park" alt="Hingol National Park, Pakistan"><div><span class="card-meta">Balochistan</span><h3>Hingol National Park</h3><p>Unusual natural formations and striking coastal wilderness.</p><button class="btn" onclick="chooseDestination('Hingol National Park')">Plan visit</button></div></article>
+</div>
+
+<div class="section-head"><div><div class="gold">Explore by region</div><h2>Six regions, endless experiences</h2><p>Choose a region to explore its destinations.</p></div></div>
+<div class="region-strip">
+<button onclick="openRegion('Gilgit-Baltistan')">Gilgit-Baltistan<span>Hunza · Skardu · Fairy Meadows</span></button>
+<button onclick="openRegion('Khyber Pakhtunkhwa')">Khyber Pakhtunkhwa<span>Swat · Naran · Chitral</span></button>
+<button onclick="openRegion('Punjab')">Punjab<span>Lahore · Murree · Taxila</span></button>
+<button onclick="openRegion('Sindh')">Sindh<span>Karachi · Mohenjo-daro · Ranikot</span></button>
+<button onclick="openRegion('Azad Kashmir')">Azad Kashmir<span>Neelum Valley · Muzaffarabad</span></button>
+<button onclick="openRegion('Balochistan')">Balochistan<span>Gwadar · Makran · Hingol</span></button>
+</div>
+<div class="region-links" aria-label="Popular places by region">
+<button onclick="openPlace('Hunza Valley')">Hunza Valley</button><button onclick="openPlace('Skardu')">Skardu</button><button onclick="openPlace('Swat Valley')">Swat Valley</button><button onclick="openPlace('Lahore')">Lahore</button><button onclick="openPlace('Karachi')">Karachi</button><button onclick="openPlace('Neelum Valley')">Neelum Valley</button><button onclick="openPlace('Gwadar')">Gwadar</button><button onclick="openPlace('Makran Coastal Highway')">Makran Coast</button>
+</div>
+<div class="section-head"><div><div class="gold">The little details</div><h2>Travel inspiration</h2></div></div><div class="why-grid"><div class="why-item"><h3>Choose your season</h3><p>Spring brings blossoms, summer is popular for northern valleys, autumn paints the mountains in warm colours and winter offers snowy scenery in selected areas.</p></div><div class="why-item"><h3>Respect local culture</h3><p>Dress thoughtfully, ask before photographing people and follow local guidance at heritage sites and natural areas.</p></div><div class="why-item"><h3>Plan ahead</h3><p>Check road conditions, weather, travel times and local arrangements before visiting remote destinations.</p></div></div>
+</section>
+
+<section id="destinations" class="page"><div class="gold">Explore Pakistan</div><h1>Destinations</h1><p>Search the places you would love to explore.</p>
+<div class="filter"><input id="search" placeholder="Search destination..." oninput="filterPlaces()"><select id="region" onchange="filterPlaces()"><option value="all">All regions</option><option>Gilgit-Baltistan</option><option>Khyber Pakhtunkhwa</option><option>Punjab</option><option>Sindh</option><option>Azad Kashmir</option><option>Balochistan</option></select></div>
+<div id="places" class="cards"></div></section>
+
+<section id="packages" class="page"><div class="gold">Curated experiences</div><h1>Travel, beautifully planned.</h1><p>Thoughtfully planned sample itineraries for travellers who want to experience Pakistan with comfort, local insight and memorable moments. From mountain escapes to cultural city breaks, each sample package gives you a starting point for planning your journey.</p><p class="package-note">Our packages can be discussed and adjusted according to your preferred dates, group size and travel interests. Prices shown are illustrative estimates per person and may vary by season and availability.</p><div class="cards">
+<article class="card"><img class="named-image" loading="lazy" data-place="Hunza Valley" alt="Hunza Valley mountain scenery"><div><h3>Mountain Escape</h3><p>Hunza • 5 days</p><p>Enjoy scenic mountain drives, local culture and beautiful valley viewpoints.</p><p><b>PKR 85,000</b></p><button class="btn" onclick="selectPackage(85000)">Choose package</button></div></article>
+<article class="card"><img class="named-image" loading="lazy" data-place="Skardu" alt="Skardu lakes and valleys"><div><h3>Lakes & Valleys</h3><p>Skardu • 6 days</p><p>Explore dramatic landscapes, lakes and the peaceful atmosphere of the north.</p><p><b>PKR 110,000</b></p><button class="btn" onclick="selectPackage(110000)">Choose package</button></div></article>
+<article class="card"><img class="named-image" loading="lazy" data-place="Lahore" alt="Lahore heritage architecture"><div><h3>Heritage Discovery</h3><p>Lahore • 3 days</p><p>Discover historic architecture, traditional markets and the city’s food culture.</p><p><b>PKR 45,000</b></p><button class="btn" onclick="selectPackage(45000)">Choose package</button></div></article>
+<article class="card"><img class="named-image" loading="lazy" data-place="Neelum Valley" alt="Neelum Valley river and forest scenery"><div><h3>Kashmir Valley Retreat</h3><p>Neelum Valley • 4 days / 3 nights</p><p>River views, forest scenery and relaxed valley exploration.</p><p><b>PKR 68,000 per person</b></p><button class="btn" onclick="selectPackage(68000)">Choose package</button></div></article>
+<article class="card"><img class="named-image" loading="lazy" data-place="Gwadar" alt="Gwadar and Balochistan coastline"><div><h3>Balochistan Coastal Escape</h3><p>Gwadar & Ormara • 4 days / 3 nights</p><p>Coastal viewpoints, beach stops and scenic road-trip experiences.</p><p><b>PKR 72,000 per person</b></p><button class="btn" onclick="selectPackage(72000)">Choose package</button></div></article>
+<article class="card"><img class="named-image" loading="lazy" data-place="Naltar Valley" alt="Naltar Valley mountain scenery"><div><h3>North Pakistan Explorer</h3><p>Hunza & Naltar • 7 days / 6 nights</p><p>Mountain villages, scenic drives and cultural stops.</p><p><b>PKR 135,000 per person</b></p><button class="btn" onclick="selectPackage(135000)">Choose package</button></div></article>
+<article class="card"><img class="named-image" loading="lazy" data-place="Skardu" alt="Skardu and Shigar Valley scenery"><div><h3>Skardu Adventure</h3><p>Skardu & Shigar • 5 days / 4 nights</p><p>Lake visits, valley scenery and heritage experiences.</p><p><b>PKR 98,000 per person</b></p><button class="btn" onclick="selectPackage(98000)">Choose package</button></div></article>
+</div></section>
+
+<section id="booking" class="page"><div class="gold">Make it yours</div><h1>Plan your journey</h1>
+<form id="bookform" onsubmit="submitBooking(event)"><label>Full name</label><input required minlength="2" placeholder="Your name">
+<label>Email</label><input type="email" required placeholder="name@example.com">
+<label>Destination</label><select id="destination" required><option value="">Select a destination</option></select>
+<label>Package</label><select id="pkg" onchange="calcTotal()"><option value="85000">Mountain Escape — PKR 85,000</option><option value="110000">Lakes & Valleys — PKR 110,000</option><option value="45000">Heritage Discovery — PKR 45,000</option><option value="68000">Kashmir Valley Retreat — PKR 68,000</option><option value="72000">Balochistan Coastal Escape — PKR 72,000</option><option value="135000">North Pakistan Explorer — PKR 135,000</option><option value="98000">Skardu Adventure — PKR 98,000</option></select>
+<label>Preferred date</label><input type="date" required>
+<label>Travelers</label><input id="guests" type="number" min="1" max="20" value="1" required oninput="calcTotal()">
+<p><b>Estimated total: <span id="total">PKR 85,000</span></b></p><button class="btn" type="submit">Submit  request</button></form></section>
+
+<section id="about" class="page">
+  <div class="gold">Get to know us</div>
+  <h1>About Explore Pakistan</h1>
+  <div class="info-panel">
+    <h2>Your journey, thoughtfully planned.</h2>
+    <p>Explore Pakistan is a travel agency concept dedicated to introducing travellers to the natural beauty, cultural heritage and welcoming communities of Pakistan. We bring together destination inspiration and sample travel packages to help visitors plan meaningful journeys across the country.</p>
+    <p>Whether you dream of the mountains of Gilgit-Baltistan, the green valleys of Azad Kashmir, the historic streets of Lahore or the beautiful coastline of Balochistan, our aim is to make discovering Pakistan easier and more inspiring.</p>
+    <p>We believe every journey should be memorable, comfortable and respectful of local people, traditions and the environment. Explore our destinations, find a package that matches your interests and get in touch to discuss your travel plans.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-item"><h3>Discover more</h3><p>Explore destinations from Pakistan’s mountains and valleys to its historic cities and coastlines.</p></div>
+    <div class="why-item"><h3>Travel with purpose</h3><p>Learn about local culture, heritage and nature while travelling thoughtfully.</p></div>
+    <div class="why-item"><h3>Plan your way</h3><p>Use our sample packages as inspiration for a trip shaped around your interests.</p></div>
+  </div>
+</section>
+
+<section id="contact" class="page">
+  <div class="gold">We are here to help</div>
+  <h1>Contact Us</h1>
+  <p>Have a question about a destination or one of our sample travel packages? Get in touch using the contact details below.</p>
+  <div class="info-panel">
+    <h2>Let’s plan your next journey.</h2>
+    <p>Contact Explore Pakistan for general travel enquiries and package information.</p>
+    <div class="contact-grid">
+      <div class="contact-item"><strong>Email address</strong><a href="mailto:abcdefg@gmail.com">abcdefg@gmail.com</a></div>
+      <div class="contact-item"><strong>Phone number</strong><a href="tel:0300-0000000">0300-0000000</a></div>
+    </div>
+  </div>
+</section>
+</main><footer><strong>EXPLORE PAKISTAN</strong><p>Discover beautiful destinations, meaningful experiences and memorable journeys across Pakistan.</p><p><a href="#about" onclick="showPage('about')" style="color:#fff">About</a> &nbsp;•&nbsp; <a href="#contact" onclick="showPage('contact')" style="color:#fff">Contact</a> &nbsp;•&nbsp; <a href="mailto:abcdefg@gmail.com" style="color:#fff">Email us</a></p><p>Email: abcdefg@gmail.com &nbsp; | &nbsp; Phone: 0300-0000000</p><small>© 2026 Explore Pakistan • ICT website project • Have a nice journey!</small></footer><div id="toast"></div>
+<script>
+const destinations=[
+['Hunza Valley','Gilgit-Baltistan','https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85','Autumn colours, mountain scenery and historic villages'],
+['Skardu','Gilgit-Baltistan','Skardu','High mountain river landscapes and dramatic peaks'],
+['Fairy Meadows','Gilgit-Baltistan','https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Nanga_Parbat%2CFairy_Meadows.jpg/960px-Nanga_Parbat%2CFairy_Meadows.jpg','Alpine meadows with views of Nanga Parbat'],
+['Khaplu','Gilgit-Baltistan','Khaplu','Traditional villages and mountain culture'],
+['Neelum Valley','Azad Kashmir','Neelum Valley','Green valleys, forests and rivers'],
+['Naran & Kaghan','Khyber Pakhtunkhwa','Kaghan Valley','Turquoise alpine lake and snow-covered peaks'],
+['Swat Valley','Khyber Pakhtunkhwa','Swat Valley','Snowy mountain resort and pine-covered slopes'],
+['Lahore','Punjab','Lahore','Historic landmarks and food streets'],
+['Islamabad','Punjab','Islamabad','Faisal Mosque framed by the Margalla Hills'],
+['Taxila','Punjab','Taxila','Ancient archaeological heritage'],
+['Mohenjo-daro','Sindh','Mohenjo-daro','Ancient Indus Valley civilisation'],
+['Karachi','Sindh','Karachi','A lively coastal city and seaside views'],
+['Gwadar','Balochistan','Gwadar','Arabian Sea coastline and harbour views'],
+['Shigar Valley','Gilgit-Baltistan','Shigar Valley','Mountain culture and historic settlements'],
+['Attabad Lake','Gilgit-Baltistan','Attabad Lake','Striking turquoise water in a rugged mountain valley'],
+['Naltar Valley','Gilgit-Baltistan','Naltar Valley','Pine forests and alpine scenery'],
+['Deosai Plains','Gilgit-Baltistan','Deosai National Park','Vast high-altitude plains and open landscapes'],
+['Khunjerab Pass','Gilgit-Baltistan','Khunjerab Pass','High mountain pass on the Karakoram route'],
+['Chitral','Khyber Pakhtunkhwa','Chitral','Mountain culture and scenic valleys'],
+['Murree','Punjab','Murree','Hillside town, forested slopes and valley views'],
+['Badshahi Mosque','Punjab','Badshahi Mosque','Iconic Mughal architecture in Lahore'],
+['Makran Coastal Highway','Balochistan','Makran Coastal Highway','A scenic coastal drive beside rugged cliffs and the Arabian Sea'],
+['Ormara Beach','Balochistan','Ormara','Quiet beach along the Arabian Sea'],
+['Ranikot Fort','Sindh','Ranikot Fort','Historic fort surrounded by rugged hills'],
+['Hingol National Park','Balochistan','Hingol National Park','Unusual landscapes and coastal wilderness']
+];
+/*function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));window.scrollTo({top:0,behavior:'smooth'});location.hash=id}*/
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));
+  window.scrollTo({top:0, behavior:'instant'});
+  history.replaceState(null, '', '#'+id);
+}
+function imageUrl(value){return value.startsWith('http')||value.startsWith('assets/')?value:`https://images.unsplash.com/${value}?auto=format&fit=crop&w=900&q=85`;}
+const placeWikiTitles={
+'Hunza Valley':'Hunza Valley','Skardu':'Skardu','Fairy Meadows':'Fairy Meadows (Pakistan)','Khaplu':'Khaplu','Neelum Valley':'Neelum Valley','Naran & Kaghan':'Kaghan Valley','Swat Valley':'Swat Valley','Lahore':'Lahore','Islamabad':'Islamabad','Taxila':'Taxila','Mohenjo-daro':'Mohenjo-daro','Karachi':'Karachi','Gwadar':'Gwadar','Shigar Valley':'Shigar','Attabad Lake':'Attabad Lake','Naltar Valley':'Naltar Valley','Deosai Plains':'Deosai National Park','Khunjerab Pass':'Khunjerab Pass','Chitral':'Chitral','Murree':'Murree','Badshahi Mosque':'Badshahi Mosque','Makran Coastal Highway':'Makran Coastal Highway','Ormara Beach':'Ormara','Ranikot Fort':'Ranikot Fort','Hingol National Park':'Hingol National Park'
+};
+const placeImages = {"Hunza Valley":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Hunza_Valley_HDR.jpg/1280px-Hunza_Valley_HDR.jpg","Skardu":"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Shangrila_resort_skardu.jpg/1280px-Shangrila_resort_skardu.jpg","Fairy Meadows":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Fairy_Meadows_and_the_view_of_Nanga_Parbat.jpg/1280px-Fairy_Meadows_and_the_view_of_Nanga_Parbat.jpg","Khaplu":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/View_of_main_entrance_of_Khaplu_Palace.jpg/1280px-View_of_main_entrance_of_Khaplu_Palace.jpg","Neelum Valley":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Neelum_Valley%2C_Azad_Jammu_%26_Kashmir%2C_Pakistan.jpg/1280px-Neelum_Valley%2C_Azad_Jammu_%26_Kashmir%2C_Pakistan.jpg","Naran & Kaghan":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Siri_Paye%2C_Shogran%2C_Kaghan_Valley.jpg/1280px-Siri_Paye%2C_Shogran%2C_Kaghan_Valley.jpg","Swat Valley":"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Mahodand_l.jpg/1280px-Mahodand_l.jpg","Lahore":"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Lahore_Fort_view_from_Baradari.jpg/1280px-Lahore_Fort_view_from_Baradari.jpg","Islamabad":"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Faisal_Mosque%2C_Islamabad_III.jpg/1280px-Faisal_Mosque%2C_Islamabad_III.jpg","Taxila":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Dharmarajika_stupa%2CTaxila.jpg/1280px-Dharmarajika_stupa%2CTaxila.jpg","Mohenjo-daro":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Mohenjodaro_-_view_of_the_stupa_mound.JPG/1280px-Mohenjodaro_-_view_of_the_stupa_mound.JPG","Karachi":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Clifton_Karachi_View.jpg/1280px-Clifton_Karachi_View.jpg","Gwadar":"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Gwadar_city%2C_the_doors_of_Air.jpg/1280px-Gwadar_city%2C_the_doors_of_Air.jpg","Shigar Valley":"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Shigar%2C_Skardu.jpg/1280px-Shigar%2C_Skardu.jpg","Attabad Lake":"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Attabad.jpg/1280px-Attabad.jpg","Naltar Valley":"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Naltar_lake_in_Autumn%2C_Gilgit.JPG/1280px-Naltar_lake_in_Autumn%2C_Gilgit.JPG","Deosai Plains":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Deosai_pic_hd.jpg/1280px-Deosai_pic_hd.jpg","Khunjerab Pass":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/China_Border%2C_Pakistan.jpg/1280px-China_Border%2C_Pakistan.jpg","Chitral":"https://upload.wikimedia.org/wikipedia/commons/2/2d/Chitral_montage.jpg","Murree":"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sunset_in_hills_-_Holy_Trinity_Church%2C_Murree.jpg/1280px-Sunset_in_hills_-_Holy_Trinity_Church%2C_Murree.jpg","Badshahi Mosque":"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Badshahi_Mosque_front_picture.jpg/1280px-Badshahi_Mosque_front_picture.jpg","Makran Coastal Highway":"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Makran_Coastal_Highway%2C_Balochistan.jpg/1280px-Makran_Coastal_Highway%2C_Balochistan.jpg","Ormara Beach":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Double_crecent_beach_view.jpg/1280px-Double_crecent_beach_view.jpg","Ranikot Fort":"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ranikot_Wall_%26_Fort_View.jpg/1280px-Ranikot_Wall_%26_Fort_View.jpg","Hingol National Park":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hingool_Nationa_Park_and_Makran_Coastal_Highway.jpg/1280px-Hingool_Nationa_Park_and_Makran_Coastal_Highway.jpg"};
+
+function setNamedImages(){
+  document.querySelectorAll('img.named-image').forEach(img=>{
+    const place=img.dataset.place;
+    const url=placeImages[place];
+    if(url){
+      img.src=url;
+      img.onerror=()=>{
+        img.onerror=null;
+        img.classList.add('image-unavailable');
+        img.alt=place+' photo could not be loaded. Please check your internet connection.';
+      };
+    }else{
+      img.classList.add('image-unavailable');
+      img.alt=place+' image unavailable';
+    }
+  });
+}
+function renderPlaces(){
+  const box=document.getElementById('places');
+  box.innerHTML=destinations.map(d=>{
+    const image=placeImages[d[0]]||'';
+    return `<article class="card" data-name="${d[0].toLowerCase()}" data-region="${d[1]}"><img loading="lazy" decoding="async" src="${image}" alt="${d[0]} in ${d[1]}" onerror="this.onerror=null;this.classList.add('image-unavailable');this.alt='${d[0]} photo could not be loaded. Check your internet connection.'"><div><small>${d[1]}</small><h3>${d[0]}</h3><p>${d[3]}</p><button class="btn" onclick="chooseDestination('${d[0]}')">Plan visit</button></div></article>`;
+  }).join('');
+  const select=document.getElementById('destination');
+  destinations.forEach(d=>select.add(new Option(d[0],d[0])));
+}
+function filterPlaces(){const q=document.getElementById('search').value.toLowerCase();const r=document.getElementById('region').value;document.querySelectorAll('#places .card').forEach(c=>c.hidden=!(c.dataset.name.includes(q)&&(r==='all'||c.dataset.region===r)))}
+function openRegion(region){showPage('destinations');document.getElementById('region').value=region;document.getElementById('search').value='';filterPlaces();}
+function openPlace(name){showPage('destinations');document.getElementById('region').value='all';document.getElementById('search').value=name;filterPlaces();}
+function chooseDestination(name){document.getElementById('destination').value=name;showPage('booking')}
+function selectPackage(price){document.getElementById('pkg').value=String(price);calcTotal();showPage('booking')}
+function calcTotal(){const price=Number(document.getElementById('pkg').value);const count=Math.max(1,Number(document.getElementById('guests').value||1));document.getElementById('total').textContent='PKR '+(price*count).toLocaleString('en-PK')}
+function submitBooking(e){e.preventDefault();if(!e.target.reportValidity())return;const t=document.getElementById('toast');t.textContent='Demo request completed! No data was sent to a server.';t.style.display='block';setTimeout(()=>t.style.display='none',3000);e.target.reset();calcTotal()}
+renderPlaces();setNamedImages();calcTotal();if(location.hash&&document.getElementById(location.hash.slice(1)))showPage(location.hash.slice(1));
+</script></body></html>
